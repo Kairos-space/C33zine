@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "asvoff18-awards-arch-connelly-art-in-drag",
+    "category": "culture",
+    "subsection": "film",
+    "publishedAt": "2026-11-23",
+    "status": "published",
+    "tag": {
+      "zh": "电影节",
+      "en": "Festival"
+    },
+    "title": {
+      "zh": "《Arch Connelly: Art in Drag》获 ASVOFF 18 大奖",
+      "en": "Arch Connelly: Art in Drag Wins ASVOFF 18 Grand Prize"
+    },
+    "summary": {
+      "zh": "Lisa Rovner 的档案电影拿下大奖；《SISYPHE》同时获得最佳导演和最佳表演。",
+      "en": "Lisa Rovner’s archival portrait takes the top prize, while SISYPHE wins both Best Director and Best Acting."
+    },
+    "byline": {
+      "zh": "C33",
+      "en": "C33"
+    },
+    "body": {
+      "zh": "ASVOFF 18 于 11 月 12 日至 15 日在巴黎 Dover Street Market 举行。由帽饰设计师 Stephen Jones 担任主席的评审团，把本届大奖颁给 Lisa Rovner 执导的《Arch Connelly: Art in Drag》。[影展获奖名单](https://ashadedviewonfashion.com/2026/11/19/asvoff-18-and-the-winners-are/)\n\n这部影片由 Aspen Art Museum 为展览《Straighten Your Wig and Pray》委托制作。影片以 Connelly 在 1990 年代初留下的录音访谈为主轴，穿插照片、作品和影像档案，让这位艺术家亲自讲述自己的创作与经历。[影片资料](https://aspenartmuseum.org/art-and-ideas/arch-connelly-art-in-drag-by-lisa-rovner/)\n\nServices Généraux 的《SISYPHE》获得最佳导演和最佳表演；Gonzalo Hergueta 讲述设计师 Miguel Adrover 的《The Designer Is Dead》获得最佳纪录片；Candice Lo 的《The Tinted Bloom》获得中国时尚广告艺术电影单元奖项。\n\n在 [C33 对 Stephen Jones 的采访](/zh/read/asvoff18-stephen-jones-interview)中，他谈到时尚电影不必是广告。把这份获奖名单放在一起看：一边是艺术家的档案肖像，一边是设计师纪录片与广告短片，形式并没有被一种用途限定。",
+      "en": "ASVOFF 18 ran from 12 to 15 November at Dover Street Market Paris. Its jury, chaired by milliner Stephen Jones, awarded the Grand Prize to Lisa Rovner’s *Arch Connelly: Art in Drag*. [Official winners](https://ashadedviewonfashion.com/2026/11/19/asvoff-18-and-the-winners-are/)\n\nCommissioned by the Aspen Art Museum for its exhibition *Straighten Your Wig and Pray*, the film draws on archival material and audio interviews Connelly recorded in the early 1990s. Rovner lets the artist narrate his own life and work. [Film information](https://aspenartmuseum.org/art-and-ideas/arch-connelly-art-in-drag-by-lisa-rovner/)\n\nServices Généraux’s *SISYPHE* won Best Director and Best Acting. Gonzalo Hergueta’s film about designer Miguel Adrover, *The Designer Is Dead*, took Best Documentary. Candice Lo’s *The Tinted Bloom* won the Adverts as Art in Chinese Fashion Film award.\n\nIn [C33’s interview with Jones](/en/read/asvoff18-stephen-jones-interview), he argued that fashion film need not be advertising. The winners range from an artist’s archival portrait to a designer documentary and an advertising short. No single purpose defines them."
+    },
+    "relatedSlugs": [
+      "asvoff18-stephen-jones-interview",
+      "asvoff18-diane-pernet-interview",
+      "asvoff18-eric-daman-interview"
+    ],
+    "images": [
+      {
+        "id": "asvoff18-awards-poster",
+        "src": "/images/edition/film/asvoff18-awards-poster.jpg",
+        "role": "cover",
+        "afterParagraph": null,
+        "caption": {
+          "zh": "ASVOFF 18 官方海报。",
+          "en": "Official poster for ASVOFF 18."
+        },
+        "alt": {
+          "zh": "ASVOFF 18 黑白海报，中央是 Diane Pernet 肖像与数字 18",
+          "en": "Black-and-white ASVOFF 18 poster with Diane Pernet and the number 18"
+        },
+        "credit": {
+          "zh": "海报设计：Miguel Villalobos / ASVOFF",
+          "en": "Poster artwork: Miguel Villalobos / ASVOFF"
+        },
+        "sourcePage": "https://www.ashadedviewonfashionfilm.com/asvoff-18",
+        "width": 3277,
+        "height": 4096
+      }
+    ]
+  }
+]
