@@ -67,11 +67,11 @@ export function getIssueBySlug(slug: string): Issue | null {
   return issues.find((i) => i.slug === slug) ?? null;
 }
 
-/** Inline CSS variables for an issue's accent — apply on a wrapper element */
+/** Keep the archive pages in C33's current site palette; covers retain their original artwork. */
 export function issueAccentStyle(issue?: Issue | null): React.CSSProperties {
-  if (!issue?.accent) return {};
+  if (!issue) return {};
   return {
-    ["--accent" as string]: issue.accent,
-    ["--accent-soft" as string]: issue.accentSoft ?? issue.accent + "1a",
+    ["--accent" as string]: "#0b0b0c",
+    ["--accent-soft" as string]: "#f3f5ec",
   };
 }

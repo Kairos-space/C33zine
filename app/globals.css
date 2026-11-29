@@ -4,9 +4,10 @@
 
 :root {
   --paper: #ffffff;
-  --ink: #111111;
+  --ink: #0b0b0c;
   --line: #e6e6e6;
-  --klein: #1f2bff;
+  --klein: #0b0b0c;
+  --lime: #c6f432;
 }
 
 html,
@@ -19,6 +20,49 @@ body {
 
 body {
   font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+/* The French issue archive uses a separate layout from the bilingual pages.
+   Give its navigation, issue screens and footer the same C33 palette. */
+.legacy-shell {
+  --accent: #0b0b0c;
+  --accent-soft: #f3f5ec;
+}
+.legacy-shell > header,
+.legacy-shell > footer {
+  background: #0b0b0c;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+.legacy-shell > header .border-line,
+.legacy-shell > footer .border-line {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.legacy-shell > header .text-muted,
+.legacy-shell > footer .text-muted { color: #d0d0d0; }
+.legacy-shell > header .text-klein,
+.legacy-shell > footer .text-klein { color: var(--lime); }
+.legacy-shell > header img[alt="C33 Magazine"],
+.legacy-shell > footer img[alt="C33 Magazine"] {
+  filter: brightness(0) invert(1);
+}
+.legacy-shell > header a[href="/#newsletter"] {
+  background: var(--lime);
+  color: #0b0b0c;
+  border-radius: 12px;
+}
+.legacy-shell > header a[href="/#newsletter"]:hover { background: #fff; }
+.legacy-shell > main .text-klein { color: #0b0b0c; }
+.legacy-shell > main .bg-klein { background-color: var(--lime); }
+.legacy-shell > main .bg-klein.text-white { background-color: #0b0b0c; }
+.legacy-shell > main .border-klein { border-color: var(--lime); }
+.legacy-shell > main button.bg-klein {
+  color: #0b0b0c;
+  border-radius: 12px;
+}
+.legacy-shell > main button.bg-klein:hover {
+  background: #0b0b0c;
+  color: #fff;
 }
 
 ::selection {
