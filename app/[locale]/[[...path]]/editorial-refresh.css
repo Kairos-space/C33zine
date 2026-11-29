@@ -85,7 +85,7 @@
 .ed-grid:not(.ed-home-latest-grid) .ed-card h3 { margin-top: 7px; }
 .ed-archive-thumb,.ed-film-card-image,.ed-film-image,.ed-culture-film-media>a { background: transparent; }
 .ed-issues img { height: auto; background: transparent; }
-.ed-topic-card img { object-fit: cover; background: transparent; }
+.ed-topic-card img { object-fit: cover; object-position: center top; background: transparent; }
 .ed-article-figure>img { display: block; width: auto; max-width: 100%; height: auto; max-height: 850px; margin-inline: auto; background: transparent; }
 @media (max-width:700px) {
   .ed-archive-list article.ed-archive-row--with-image { grid-template-columns: 86px minmax(0,1fr); gap: 16px; }
