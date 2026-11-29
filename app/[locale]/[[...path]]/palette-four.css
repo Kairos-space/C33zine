@@ -19,6 +19,28 @@
 .edition .ed-mast p,
 .edition .ed-nav-tools { color: var(--p-light); }
 .edition .ed-nav { border-color: var(--p-light); }
+/* On interior pages the utility links become a white threshold into the reading canvas. */
+.edition:not(.edition--home) .ed-nav { flex-wrap: wrap; gap: 0; padding: 0; border: 0; }
+.edition:not(.edition--home) .ed-nav>div:first-child {
+  flex: 0 0 100%;
+  flex-wrap: wrap;
+  padding: 14px 42px;
+  border-top: 1px solid color-mix(in srgb, var(--p-light) 70%, transparent);
+}
+.edition:not(.edition--home) .ed-nav-tools {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 28px;
+  margin: 0;
+  padding: 13px 42px;
+  border: 0;
+  border-bottom: 1px solid #dedede;
+  background: var(--p-light);
+  color: var(--p-dark);
+}
+.edition:not(.edition--home) .ed-nav-tools a:hover { color: var(--p-dark); text-decoration-color: var(--p-accent); }
+.edition:not(.edition--home) .ed-nav-tools a:focus-visible { outline-color: var(--p-dark); }
 .edition .ed-languages a[aria-current] { color: var(--p-light); text-decoration-color: var(--p-accent); }
 .edition .ed-subscribe {
   padding: 11px 16px;
@@ -109,6 +131,8 @@
 .edition .ed-home-topics a:focus-visible,
 .edition .ed-footer a:focus-visible { outline-color: var(--p-accent); }
 @media (max-width: 700px) {
+  .edition:not(.edition--home) .ed-nav>div:first-child { gap: 16px; padding: 14px 18px; }
+  .edition:not(.edition--home) .ed-nav-tools { padding: 12px 18px; }
   .edition .ed-mast { height: 160px; padding-top: 0; align-items: center; }
   .edition .ed-mast>a:first-child { transform: none; }
   .edition .ed-home-interview-feature,

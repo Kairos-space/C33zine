@@ -3,7 +3,7 @@ import Image from 'next/image';
 import {Fragment} from 'react';
 import {LanguageLinks} from './Controls';
 import {categoryNames,type Locale} from '@/lib/edition/types';
-export default function Shell({locale,children}:{locale:Locale;children:React.ReactNode}){const en=locale==='en';return <div className="edition" lang={en?'en':'zh-CN'}>
+export default function Shell({locale,children,home=false}:{locale:Locale;children:React.ReactNode;home?:boolean}){const en=locale==='en';return <div className={`edition${home?' edition--home':''}`} lang={en?'en':'zh-CN'}>
  <a href="#edition-main" className="ed-skip">{en?'Skip to content':'跳到正文'}</a>
  <header className="ed-header">
  <div className="ed-top"><span>{en?'An independent magazine':'时尚、艺术与文化独立刊物'}</span><LanguageLinks locale={locale}/></div>
