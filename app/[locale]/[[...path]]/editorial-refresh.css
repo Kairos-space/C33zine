@@ -76,13 +76,12 @@
 .ed-archive-thumb { display: block; width: 124px; aspect-ratio: 4/5; overflow: hidden; background: #efede8; }
 .ed-archive-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-/* Interior indexes follow the photographs' own proportions. The fixed 4:5
-   frames made landscape images sit inside conspicuous grey letterboxes. */
+/* Interior indexes use a white square measure: images keep their full crop,
+   and titles align without the old grey letterboxes. */
 .ed-page-title + .ed-section { margin-top: 52px; }
-.ed-grid:not(.ed-home-latest-grid) { align-items: start; gap: 64px 28px; }
-.ed-grid:not(.ed-home-latest-grid) .ed-card-image { aspect-ratio: auto; background: transparent; margin-bottom: 16px; }
-.ed-grid:not(.ed-home-latest-grid) .ed-card-image img { display: block; width: 100%; height: auto; object-fit: contain; }
-.ed-grid:not(.ed-home-latest-grid) .ed-card-image--type { aspect-ratio: 4/5; }
+.ed-grid:not(.ed-home-latest-grid) { align-items: start; gap: 60px 28px; }
+.ed-grid:not(.ed-home-latest-grid) .ed-card-image { aspect-ratio: 1; background: transparent; margin-bottom: 16px; }
+.ed-grid:not(.ed-home-latest-grid) .ed-card-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .ed-grid:not(.ed-home-latest-grid) .ed-card h3 { margin-top: 7px; }
 .ed-archive-thumb,.ed-film-card-image,.ed-film-image,.ed-culture-film-media>a { background: transparent; }
 .ed-issues img { height: auto; background: transparent; }
@@ -270,8 +269,7 @@
     padding: 26px 0;
   }
   .ed-grid .ed-card:last-child { border-bottom: 1px solid #d4d4d4; }
-  .ed-grid:not(.ed-home-latest-grid) .ed-card-image { grid-row: span 4; aspect-ratio: auto; margin: 0; }
-  .ed-grid:not(.ed-home-latest-grid) .ed-card-image--type { aspect-ratio: 4/5; }
+  .ed-grid:not(.ed-home-latest-grid) .ed-card-image { grid-row: span 4; aspect-ratio: 1; margin: 0; }
   .ed-grid .ed-card h3 { font-size: 30px; line-height: 1.22; margin: 8px 0 12px; }
   .ed-grid .ed-card p { font-size: 14px; line-height: 1.65; }
   .ed-grid .ed-card time { margin-top: 12px; }
